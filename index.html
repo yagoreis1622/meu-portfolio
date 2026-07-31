@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/new_styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Meta Tags Básicas SEO -->
+    <title>Portfolio | Yago Dev - Web Developer & UX/UI</title>
+    <meta name="description" content="Portfólio de Yago Reis, Desenvolvedor Web, UX/UI Designer e profissional de Engenharia de Dados. Conheça meus projetos e habilidades.">
+    <meta name="keywords" content="Desenvolvedor Web, UX/UI Design, Front-end, Engenharia de Dados, Yago Reis, Portfólio">
+    <meta name="author" content="Yago Reis">
+
+    <!-- Open Graph (Cards bonitos para LinkedIn, WhatsApp, etc) -->
+    <meta property="og:title" content="Portfolio | Yago Dev">
+    <meta property="og:description" content="Conheça minha trajetória, projetos e habilidades em Desenvolvimento Web e UX/UI Design.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://seusite.com.br/"> <!-- Atualize com seu domínio final -->
+    <meta property="og:image" content="https://seusite.com.br/img/photo.png"> <!-- URL absoluta para a imagem de capa -->
+
+    <!-- Favicon (Ícone da aba do navegador) -->
+    <link rel="icon" type="image/png" href="img/favicon.png">
+</head>
+
+<body>
+
+    <header>
+        <h1>Yago <span>Dev</span></h1>
+        <nav style="display: flex; align-items: center; gap: 20px;">
+            <ul aria-label="Navegação primaria" class="navegacao-primaria">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#resumo">Resumo</a></li>
+                <li><a href="#Habilidades">Habilidades</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-toggle-btn" aria-label="Alternar tema" style="background: transparent; border: none; color: var(--text-color, #fff); font-size: 1.3rem; cursor: pointer; transition: color 0.3s ease; padding: 5px;">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <button id="menu-toggle" class="menu-toggle-btn" aria-label="Abrir menu de navegação" aria-expanded="false" style="background: transparent; border: none; color: var(--text-color, #fff); font-size: 1.5rem; cursor: pointer; padding: 5px;">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+    <section aria-label="seção curriculo download Yago" class="section-div reveal">
+        <div>
+            <h2>Olá! Sou Yago</h2>
+            <h2 class="digitando">Web Developer e UX/UI Design</h2>
+            <p>Sou desenvolvedor Front-end com formação em Sistemas de Informação e experiência em web design e criação de interfaces. Tenho atuação com HTML, CSS, JavaScript, WordPress e estudos em React, buscando desenvolver experiências digitais modernas, funcionais e centradas no usuário</p>
+            <a href="img/yago.curriculo.pdf">Download CV</a>
+        </div>
+        <img src="img/photo.png" alt="ilustration image">
+    </section>
+    <main class="reveal">
+        <article aria-label="Seção sobre mim" class="sobre" id="sobre">
+            <div class="sobre_titulo">
+                <h1>Sobre mim</h1>
+                <p>Conheça um pouco mais sobre minha trajetória profissional e pessoal.</p>
+            </div>
+            <img src="img/photo.png" alt="ilustration">
+            <div class="sobre_conteudo">
+                <div class="sobre_texto">
+                    <h1>Experiências</h1>
+                    <p>Programador de sistemas II pela empresa Natura, onde eu era responsável pela programação das
+                        revistas digitais, alimentação de planilhas e feedbacks, criação do material em pdf e criação de
+                        réguas em CRM.
+                        <br>
+                        <br>
+                        Web Designer Júnior, com atuação na criação e alteração de sites em HTML, CSS, JavaScript e
+                        WordPress, além de manutenção dos sites, criação de landing pages e design UX/UI com foco na
+                        experiência do usuário.
+                    </p>
+                </div>
+                <div class="sobre_info">
+                    <p><i class="fa-solid fa-calendar-days"></i>22/02/1994</p>
+                    <p><i class="fa-solid fa-location-dot"></i>São Paulo - Brasil</p>
+                    <p> <i class="fa-brands fa-whatsapp"></i> +55 11 95393-7222</p>
+                    <p> <i class="fa-solid fa-envelope"></i>yago.oreis@icloud.com</p>
+                </div>
+            </div>
+        </article>
+    </main>
+
+
+
+    <section class="services reveal">
+        <div class="sobre_titulo">
+            <h1>Conhecimentos</h1>
+            <p>Principais tecnologias e habilidades que domino no desenvolvimento web.</p>
+        </div>
+        <div class="my_service">
+            <ul aria-label="Navegação secundaria">
+                <li>
+                    <i class="fa-sharp fa-solid fa-pen-to-square"></i>
+                    <h3>Web Designer</h3>
+                    <p>Responsável pela criação de páginas em HTML, CSS e JavaScript com foco em design e usabilidade.
+                    </p>
+                </li>
+                <li>
+                    <i class="fa-solid fa-code"></i>
+                    <h3>Web Developer</h3>
+                    <p>Responsável pelo desenvolvimento técnico e visual de páginas da internet e manutenção de sites,
+                        definindo linguagens e integrações.</p>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-layer-group"></i>
+                    <h3>SEO & Analytics</h3>
+                    <p>Otimização para motores de busca e análise de métricas para interpretar o comportamento do
+                        usuário e melhorar o desempenho do site.</p>
+                </li>
+                <li>
+                    <i class="fa-solid fa-medal"></i>
+                    <h3>Creative Design</h3>
+                    <p>Responsável pela criação de artes visuais a partir da necessidade do cliente para diferentes
+                        mídias.</p>
+                </li>
+                <li>
+                    <i class="fa-sharp fa-solid fa-palette"></i>
+                    <h3>UX Design</h3>
+                    <p>Projetar a melhor experiência possível para os usuários, focando na usabilidade, acessibilidade e
+                        satisfação ao interagir com o produto.</p>
+                </li>
+                <li>
+                    <i class="fa-sharp fa-solid fa-palette"></i>
+                    <h3>UI Design</h3>
+                    <p>Design de interfaces focando no aspecto visual e interativo de computadores, aplicações e sites.
+                    </p>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <div class="my_resume reveal" id="resumo">
+        <div class="sobre_titulo">
+            <h1>Resumo</h1>
+            <p>Um breve histórico da minha experiência profissional e formação acadêmica.</p>
+        </div>
+        <div class="resume_generica">
+            <h2 class="experience"><i class="fa-solid fa-handshake"></i> Experience</h2>
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <span>2021-2023</span>
+                    <h3>Programador de Sistemas</h3>
+                    <p>Responsável pela criação das revistas digitais da Natura, alimentação de feedbacks, criação e
+                        alteração de PDFs e criação de réguas de relacionamento em CRM.</p>
+                </div>
+                <div class="timeline-item">
+                    <span>2020-2021</span>
+                    <h3>Web Designer</h3>
+                    <p>Responsável pela criação e alteração de websites em HTML, CSS, JavaScript e WordPress, além de
+                        criação de banners, pop-ups e design UX/UI.</p>
+                </div>
+                <div class="timeline-item">
+                    <span>2019-2020</span>
+                    <h3>Web Developer</h3>
+                    <p>Responsável pelo desenvolvimento de sites e alimentação de produtos em plataformas de loja
+                        online.</p>
+                </div>
+            </div>
+            <h2 class="education"><i class="fa-solid fa-book"></i>Education</h2>
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <span>2025 - 2027 (Cursando)</span>
+                    <h3>MBA em Engenharia de Dados</h3>
+                    <p>Especialização focada em modelagem avançada de dados, arquitetura em nuvem, processos de ETL e análise estruturada para tomada de decisão.</p>
+                </div>
+                <div class="timeline-item">
+                    <span>2019 - 2022</span>
+                    <h3>Bacharelado - Sistemas de Informação</h3>
+                    <p>Lógica de Programação, Linguagem de Programação, Fundamentos de Banco de Dados, Soft Skills,
+                        Desenvolvimento Web, Análise e Modelagem de Sistemas, Gestão de Projetos de TI.</p>
+                </div>
+                <div class="timeline-item">
+                    <span>2019 - 2020</span>
+                    <h3>Técnico - Informática</h3>
+                    <p>Manutenção de Computadores, Redes, Infraestrutura, Design Gráfico, Desenvolvimento Web e Projeto
+                        Final.</p>
+                </div>
+            </div>
+        </div>
+        <div class="cursos" id="Habilidades">
+            <div class="my_skills">
+                <h2><i class="fa-sharp fa-regular fa-star"></i>Habilidades</h2>
+                
+                <div class="skills-grid">
+                    <!-- Categoria 1: Front-End -->
+                    <div class="skills-category">
+                        <h3><i class="fa-solid fa-laptop-code"></i> Front-End</h3>
+                        <div class="skill_content">
+                            <h3><span><i class="fa-brands fa-html5"></i> HTML5</span> <span>95%</span></h3>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar" data-width="95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill_content">
+                            <h3><span><i class="fa-brands fa-css3-alt"></i> CSS3 / Tailwind / Bootstrap</span> <span>90%</span></h3>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill_content">
+                            <h3><span><i class="fa-brands fa-js"></i> JavaScript</span> <span>80%</span></h3>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar" data-width="80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill_content">
+                            <h3><span><i class="fa-brands fa-react"></i> React</span> <span>50%</span></h3>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar" data-width="50%"></div>
+                            </div>
+                        </div>
+                        <div class="skill_content">
+                            <h3><span><i class="fa-solid fa-code"></i> TypeScript</span> <span>70%</span></h3>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar" data-width="70%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Categoria 2: Engenharia de Dados & Back-End -->
+                    <div class="skills-category">
+                        <h3><i class="fa-solid fa-database"></i> Engenharia & Back-End</h3>
+                        <div class="skill_content">
+                            <h3><span><i class="fa-brands fa-node-js"></i> Node.js</span> <span>60%</span></h3>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar" data-width="60%"></div>
+                            </div>
+                        </div>
+                        <div class="skill_content">
+                            <h3><span><i class="fa-solid fa-gears"></i> Processos ETL</span> <span>75%</span></h3>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar" data-width="75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill_content">
+                            <h3><span><i class="fa-solid fa-cloud"></i> Arquitetura em Nuvem</span> <span>65%</span></h3>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar" data-width="65%"></div>
+                            </div>
+                        </div>
+                        <div class="skill_content">
+                            <h3><span><i class="fa-solid fa-chart-line"></i> Análise de Dados</span> <span>80%</span></h3>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar" data-width="80%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Categoria 3: UX/UI Design -->
+                    <div class="skills-category">
+                        <h3><i class="fa-sharp fa-solid fa-palette"></i> UX/UI Design</h3>
+                        <div class="skill_content">
+                            <h3><span><i class="fa-brands fa-figma"></i> Figma (UX/UI)</span> <span>85%</span></h3>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar" data-width="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill_content">
+                            <h3><span><i class="fa-solid fa-sitemap"></i> Prototipagem</span> <span>90%</span></h3>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar" data-width="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill_content">
+                            <h3><span><i class="fa-solid fa-user-check"></i> Testes de Usabilidade</span> <span>80%</span></h3>
+                            <div class="skill-bar-container">
+                                <div class="skill-bar" data-width="80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="projects reveal">
+        <div class="sobre_titulo">
+            <h1>Projetos</h1>
+            <p>Confira alguns dos trabalhos que desenvolvi recentemente.</p>
+        </div>
+        <div class="projects_models">
+            <ul aria-label="Navegação entre modelos de projetos">
+                <li class="all">All</li>
+                <li class="design">Design</li>
+
+                <li class="webSite">WebSites</li>
+            </ul>
+        </div>
+        <div class="projects_storage">
+            <ul aria-label="Navegação de projetos">
+                <!-- Projeto 1 -->
+                <li class="project-card design webSite active">
+                    <a href="http://www.colegiogrillimagalhaes.com.br/" target="_blank" class="project-card-link">
+                        <div class="project-img-container">
+                            <img src="img/Projects/img_1.png" alt="Colégio Grilli Magalhães">
+                        </div>
+                        <div class="project-info">
+                            <h3>Colégio Grilli</h3>
+                            <p>Site Desenvolvido por mim, quando trabalhava pela empressa rabbit.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JavaScript</span>
+                                
+                            </div>
+                        </div>
+                    </a>
+                </li>
+                <!-- Projeto 2 -->
+                <li class="project-card design webSite active">
+                    <a href="https://www.colegiosaofranciscotaboao.com.br/" target="_blank" class="project-card-link">
+                        <div class="project-img-container">
+                            <img src="img/Projects/img_2.png" alt="Colégio São Francisco Taboão">
+                        </div>
+                        <div class="project-info">
+                            <h3>São Francisco</h3>
+                            <p>Site Desenvolvido por mim, quando trabalhava pela empressa rabbit.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </a>
+                </li>
+                <!-- Projeto 3: Commitboard (projeto pessoal em React) -->
+                <li class="project-card webSite active">
+                    <div class="project-card-link">
+                        <div class="project-img-container">
+                            <img src="img/Projects/img_commitboard.png" alt="Commitboard - kanban board em React">
+                        </div>
+                        <div class="project-info">
+                            <h3>Commitboard</h3>
+                            <p>Projeto pessoal: kanban board com tema inspirado em git-flow, drag and drop e persistência local.</p>
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Vite</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <!-- TODO: troque o href abaixo pela URL do deploy (ex: Vercel) assim que publicar -->
+                                <a href="https://commitboard.vercel.app/" class="project-link-btn" target="_blank" rel="noopener">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver ao vivo
+                                </a>
+                                <a href="https://github.com/yagoreis1622/commitboard" class="project-link-btn project-link-btn--secondary" target="_blank" rel="noopener">
+                                    <i class="fa-brands fa-github"></i> Código
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <a href="https://github.com/yagoreis1622" id="link" target="_blank">Mais Projetos no GitHub</a>
+    </section>
+
+    <section class="contact-section reveal" id="contato">
+        <div class="sobre_titulo">
+            <h1>Contato</h1>
+            <p>Vamos conversar? Mande uma mensagem para mim!</p>
+        </div>
+        <form class="contact-form" id="whatsapp-form">
+            <input type="text" id="form-name" placeholder="Seu Nome" required>
+            <input type="email" id="form-email" placeholder="Seu E-mail" required>
+            <textarea id="form-message" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+            <button type="submit">Enviar Mensagem via WhatsApp</button>
+        </form>
+    </section>
+
+    <footer class="rodape"
+        style="text-align: center; padding: 2rem 0; background-color: var(--cor-primaria, #111); color: var(--cor-texto, #fff); margin-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1);">
+        <p>&copy; 2026 Yago Dev. Todos os direitos reservados.</p>
+        <div style="margin-top: 1rem;">
+            <a href="https://api.whatsapp.com/send?phone=55011953937222" target="_blank"
+                style="color: inherit; margin: 0 10px; font-size: 1.5rem;"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.linkedin.com/in/yago-reiis/"
+                style="color: inherit; margin: 0 10px; font-size: 1.5rem;"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/yagoreis1622" style="color: inherit; margin: 0 10px; font-size: 1.5rem;"><i
+                    class="fa-brands fa-github"></i></a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

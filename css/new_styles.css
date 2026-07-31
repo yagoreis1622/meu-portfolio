@@ -1,0 +1,519 @@
+/* --- WOW Factor Styles & Modernizations --- */
+
+/* 1. CSS Variables & Theme Definitions */
+:root {
+    --bg-color: #000000;
+    --bg-section: #111111;
+    --bg-card: #1f1f1f;
+    --bg-lighter: #151515;
+    --text-color: #ffffff;
+    --text-muted: #a0a0a0;
+    --text-light: #f7f7f7;
+    --primary-color: #dc3545;
+    --primary-hover: #ff5d56;
+    --border-color: #333333;
+    
+    /* Footer mapping */
+    --cor-primaria: #111111;
+    --cor-texto: #ffffff;
+}
+
+.light-theme {
+    --bg-color: #f8fafc;
+    --bg-section: #ffffff;
+    --bg-card: #f1f5f9;
+    --bg-lighter: #f8fafc;
+    --text-color: #0f172a;
+    --text-muted: #64748b;
+    --text-light: #334155;
+    --primary-color: #dc3545;
+    --primary-hover: #ef4444;
+    --border-color: #e2e8f0;
+    
+    /* Footer mapping */
+    --cor-primaria: #f1f5f9;
+    --cor-texto: #0f172a;
+}
+
+/* 2. Scroll Reveal Animations */
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 3. Glassmorphism Header */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: background-color 0.3s ease, backdrop-filter 0.3s ease, padding 0.3s ease;
+    background-color: var(--bg-color);
+}
+
+header.scrolled {
+    background-color: rgba(0, 0, 0, 0.75) !important;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 10px 70px;
+}
+
+.light-theme header.scrolled {
+    background-color: rgba(255, 255, 255, 0.8) !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+
+.section-div {
+    margin-top: 80px;
+    background-color: var(--bg-color) !important;
+}
+
+.section-div div h2 {
+    color: var(--text-color) !important;
+}
+
+.section-div div p {
+    color: var(--text-muted) !important;
+}
+
+.section-div div a {
+    color: var(--text-color) !important;
+    border-color: var(--text-color) !important;
+}
+
+/* 4. Theme Button Styling */
+.theme-toggle-btn:hover {
+    color: var(--primary-color) !important;
+    transform: scale(1.1);
+}
+
+/* 5. Theme Overrides for Core Elements */
+body {
+    background-color: var(--bg-color) !important;
+    color: var(--text-color) !important;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+main {
+    background-color: var(--bg-section) !important;
+    color: var(--text-color) !important;
+}
+
+.sobre_texto h1 {
+    color: var(--text-color) !important;
+}
+
+.sobre_texto p {
+    color: var(--text-muted) !important;
+}
+
+.sobre_info p {
+    color: var(--text-color) !important;
+}
+
+header h1 span {
+    color: var(--text-color) !important;
+}
+
+header .navegacao-primaria li a {
+    color: var(--text-color) !important;
+}
+
+.services {
+    background-color: var(--bg-lighter) !important;
+}
+
+.my_service ul li {
+    background-color: var(--bg-card) !important;
+}
+
+.my_service ul li h3 {
+    color: var(--text-color) !important;
+}
+
+.my_service ul li p {
+    color: var(--text-muted) !important;
+}
+
+.resume_generica .experience_content div,
+.resume_generica .education_content div {
+    background-color: var(--bg-card) !important;
+}
+
+.resume_generica .experience_content div p,
+.resume_generica .education_content div p {
+    color: var(--text-muted) !important;
+}
+
+.resume_generica .experience_content div h3,
+.resume_generica .education_content div h3 {
+    color: var(--text-color) !important;
+}
+
+.funfacts ul li {
+    background-color: var(--bg-card) !important;
+    border-color: var(--border-color) !important;
+}
+
+.funfacts ul li p {
+    color: var(--text-muted) !important;
+}
+
+.funfacts ul li span {
+    color: var(--text-color) !important;
+}
+
+/* 6. Skills Section Categorized Grid styling */
+.my_skills ul {
+    display: none !important; /* Hide old stars */
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+.skills-category {
+    background-color: var(--bg-card);
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.skills-category h3 {
+    color: var(--primary-color);
+    font-size: 1.4rem;
+    margin-bottom: 25px;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.skill_content {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    margin-top: 20px;
+}
+
+.skill_content h3 {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.1rem;
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+.skill_content h3 span i {
+    color: var(--primary-color);
+    margin-right: 8px;
+    font-size: 1.2rem;
+}
+
+.skill_content h3 span:last-child {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.skill-bar-container {
+    width: 100%;
+    background-color: var(--bg-color);
+    border-radius: 10px;
+    height: 8px;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid var(--border-color);
+}
+
+.skill-bar {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary-color), var(--primary-hover));
+    width: 0;
+    border-radius: 10px;
+    transition: width 1.5s ease-in-out;
+}
+
+/* 7. Modern Project Cards styling */
+.projects {
+    background-color: var(--bg-lighter) !important;
+}
+
+.projects_models ul li {
+    background-color: var(--bg-card) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-muted) !important;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.projects_models ul li.active {
+    background-color: var(--primary-color) !important;
+    color: #ffffff !important;
+    border-color: var(--primary-color) !important;
+}
+
+.projects_storage ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 50px;
+    padding: 0;
+}
+
+.projects_storage ul li.project-card {
+    display: none;
+    background-color: var(--bg-card);
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    height: 100%;
+    flex-direction: column;
+}
+
+.projects_storage ul li.project-card.active {
+    display: flex;
+    animation: animationImageButtom 0.6s ease-in-out forwards;
+}
+
+.projects_storage ul li.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.project-img-container {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    position: relative;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.project-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.projects_storage ul li.project-card:hover .project-img-container img {
+    transform: scale(1.08);
+}
+
+.project-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    text-align: left;
+}
+
+.project-info h3 {
+    color: var(--text-color);
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.project-info p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.4;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.project-tags .tag {
+    background-color: var(--bg-color);
+    color: var(--primary-color);
+    font-size: 0.75rem;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    border: 1px solid var(--border-color);
+}
+
+.project-links {
+    display: flex;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 5px;
+}
+
+.project-link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+    color: var(--text-color) !important;
+    transition: all 0.25s ease;
+}
+
+.project-link-btn--secondary {
+    background-color: transparent;
+}
+
+.project-link-btn--secondary:hover {
+    background-color: var(--bg-card);
+    border-color: var(--text-muted);
+}
+
+.project-link-btn:not(.project-link-btn--secondary) {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.project-link-btn:not(.project-link-btn--secondary):hover {
+    background-color: var(--primary-hover);
+    border-color: var(--primary-hover);
+}
+
+/* Estilo temporário: indica visualmente que o link ainda não foi preenchido.
+   Remova a classe "project-link-btn--pending" do HTML assim que atualizar o href. */
+.project-link-btn--pending {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.project-link-btn--pending::after {
+    content: ' (em breve)';
+    font-size: 0.75rem;
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+
+
+#link {
+    background-color: var(--bg-card) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-color) !important;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    display: inline-block;
+    margin-top: 30px;
+}
+
+#link:hover {
+    background-color: var(--primary-color) !important;
+    color: #ffffff !important;
+    border-color: var(--primary-color) !important;
+}
+
+/* 8. Vertical Timeline Hover Animation */
+.my_resume {
+    color: var(--text-color) !important;
+}
+
+.timeline-item {
+    background-color: var(--bg-card) !important;
+}
+
+.timeline-item span {
+    color: var(--primary-color) !important;
+}
+
+.timeline-item h3 {
+    color: var(--text-color) !important;
+}
+
+.timeline-item p {
+    color: var(--text-muted) !important;
+}
+
+/* 9. Contact Section & Form Styling */
+.contact-section {
+    background-color: var(--bg-section) !important;
+    padding: 80px 30px;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 40px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--bg-card) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 5px;
+    color: var(--text-color) !important;
+    font-family: 'Poppins', sans-serif;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 0 10px rgba(220, 53, 69, 0.2) !important;
+}
+
+.contact-form button {
+    padding: 15px;
+    background-color: var(--primary-color) !important;
+    color: #fff !important;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: var(--primary-hover) !important;
+}
+
+/* Responsive adjustment for Grid */
+@media (max-width: 768px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* 10. Mobile menu button visibility fix */
+.menu-toggle-btn {
+    display: none;
+}
+
+@media (max-width: 992px) {
+    .menu-toggle-btn {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+    }
+}
